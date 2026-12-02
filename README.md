@@ -1,4 +1,6 @@
-# fork-ts-checker-webpack-plugin 9.2.3: build fails with `The "path" argument must be of type string. Received undefined`
+# fork-ts-checker-webpack-plugin 9.2.3 failure
+
+Would previously silently fail on `The "path" argument must be of type string. Received undefined`, but now fails the whole build.
 
 Minimal repro (typescript + webpack + the plugin only).
 
