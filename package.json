@@ -1,0 +1,15 @@
+{
+  "name": "fork-ts-checker-9-2-3-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal repro: fork-ts-checker-webpack-plugin 9.2.3 fails the build with 'The \"path\" argument must be of type string. Received undefined' (build: true + non-composite tsconfig). 9.2.2 only logs it.",
+  "scripts": {
+    "build": "webpack build"
+  },
+  "devDependencies": {
+    "fork-ts-checker-webpack-plugin": "9.2.3",
+    "typescript": "5.9.3",
+    "webpack": "5.101.2",
+    "webpack-cli": "6.0.1"
+  }
+}
